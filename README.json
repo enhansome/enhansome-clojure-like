@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "Jolt",
-          "description": "Jolt 🔗 ➕ 114⭐",
+          "description": "Jolt 🔗 ➕ 116⭐",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15,11 +15,11 @@
             "id": 1256501697,
             "language": "Scheme",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-01T07:58:57Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-02T15:26:34Z",
+            "open_issues": 27,
             "owner": "jolt-lang",
             "repo": "jolt",
-            "stars": 424,
+            "stars": 435,
             "topics": [
               "chez",
               "chez-scheme",
@@ -36,7 +36,7 @@
         {
           "node_type": "item",
           "title": "jank",
-          "description": "jank 🔗 ➕ 78⭐",
+          "description": "jank 🔗 ➕ 79⭐",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -45,11 +45,11 @@
             "id": 21428070,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T18:19:05Z",
-            "open_issues": 92,
+            "last_commit": "2026-12-01T19:32:00Z",
+            "open_issues": 93,
             "owner": "jank-lang",
             "repo": "jank",
-            "stars": 3416,
+            "stars": 3417,
             "topics": [
               "clojure",
               "compiler",
@@ -68,7 +68,7 @@
         {
           "node_type": "item",
           "title": "clojurust",
-          "description": "clojurust 🔗 ➕ 67⭐",
+          "description": "clojurust 🔗 ➕ 68⭐",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -77,11 +77,11 @@
             "id": 1171100503,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T05:25:35Z",
-            "open_issues": 44,
+            "last_commit": "2026-12-02T04:51:02Z",
+            "open_issues": 45,
             "owner": "csm",
             "repo": "clojurust",
-            "stars": 134,
+            "stars": 135,
             "topics": [
               "clojure",
               "rust"
@@ -101,11 +101,11 @@
             "id": 84521458,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:11:44Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-01T13:34:32Z",
+            "open_issues": 71,
             "owner": "janet-lang",
             "repo": "janet",
-            "stars": 4496,
+            "stars": 4499,
             "topics": [
               "c",
               "functional-language",
@@ -136,7 +136,7 @@
             "open_issues": 148,
             "owner": "carp-lang",
             "repo": "Carp",
-            "stars": 6117,
+            "stars": 6120,
             "topics": [
               "functional",
               "functional-programming",
@@ -164,7 +164,7 @@
             "id": 1404071107,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T04:48:32Z",
+            "last_commit": "2026-12-02T13:41:55Z",
             "open_issues": 1,
             "owner": "WhimsicalCode",
             "repo": "clojurific",
@@ -189,7 +189,7 @@
             "open_issues": 61,
             "owner": "kanaka",
             "repo": "mal",
-            "stars": 10777,
+            "stars": 10780,
             "topics": [
               "bash",
               "c",
@@ -227,7 +227,7 @@
             "id": 201467090,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T11:38:26Z",
+            "last_commit": "2026-12-02T11:46:19Z",
             "open_issues": 31,
             "owner": "babashka",
             "repo": "babashka",
@@ -259,7 +259,7 @@
             "open_issues": 18,
             "owner": "squint-cljs",
             "repo": "squint",
-            "stars": 938,
+            "stars": 939,
             "topics": [
               "clojure",
               "clojurescript",
@@ -284,7 +284,7 @@
             "open_issues": 0,
             "owner": "clojure",
             "repo": "clojure",
-            "stars": 10993,
+            "stars": 10994,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
@@ -332,11 +332,11 @@
                 "id": 340518175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:24:31Z",
+                "last_commit": "2026-12-02T15:12:02Z",
                 "open_issues": 185,
                 "owner": "nooga",
                 "repo": "let-go",
-                "stars": 585,
+                "stars": 586,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -360,40 +360,19 @@
                 "id": 1457487906,
                 "language": "Java",
                 "license": "Unlicense",
-                "last_commit": "2026-11-30T13:28:09Z",
+                "last_commit": "2026-12-02T14:34:03Z",
                 "open_issues": 0,
                 "owner": "kimtg",
                 "repo": "Clojol",
-                "stars": 14,
+                "stars": 17,
                 "topics": []
               },
               "first_seen": "2026-11-27T02:17:48.745Z"
             },
             {
               "node_type": "item",
-              "title": "Glojure",
-              "description": "Glojure ➕ 12⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Clojure interpreter hosted on Go, with extensible interop support.",
-                "homepage": null,
-                "id": 570750090,
-                "language": "Go",
-                "license": "EPL-1.0",
-                "last_commit": "2026-11-20T17:16:16Z",
-                "open_issues": 2,
-                "owner": "glojurelang",
-                "repo": "glojure",
-                "stars": 740,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
               "title": "Fennel",
-              "description": "Fennel ↗ 🔗 ➕ 10⭐",
+              "description": "Fennel ↗ 🔗 ➕ 11⭐",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -412,6 +391,82 @@
                   "language",
                   "lisp",
                   "lua"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Glojure",
+              "description": "Glojure ➕ 11⭐",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Clojure interpreter hosted on Go, with extensible interop support.",
+                "homepage": null,
+                "id": 570750090,
+                "language": "Go",
+                "license": "EPL-1.0",
+                "last_commit": "2026-11-20T17:16:16Z",
+                "open_issues": 2,
+                "owner": "glojurelang",
+                "repo": "glojure",
+                "stars": 741,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Hy",
+              "description": "Hy 🔗 ➕ 10⭐",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A dialect of Lisp that's embedded in Python",
+                "homepage": "http://hylang.org",
+                "id": 7184072,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-27T18:03:22Z",
+                "open_issues": 10,
+                "owner": "hylang",
+                "repo": "hy",
+                "stars": 5449,
+                "topics": [
+                  "compiler",
+                  "hy",
+                  "lisps",
+                  "macros",
+                  "metaprogramming",
+                  "python"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ClojureDart",
+              "description": "ClojureDart ➕ 10⭐",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Clojure dialect for Flutter and Dart",
+                "homepage": null,
+                "id": 332686695,
+                "language": "Clojure",
+                "license": null,
+                "last_commit": "2026-11-09T10:49:51Z",
+                "open_issues": 128,
+                "owner": "Tensegritics",
+                "repo": "ClojureDart",
+                "stars": 1657,
+                "topics": [
+                  "clojure",
+                  "dart",
+                  "flutter",
+                  "native",
+                  "ui"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -468,91 +523,32 @@
             },
             {
               "node_type": "item",
-              "title": "Hy",
-              "description": "Hy 🔗 ➕ 9⭐",
+              "title": "ClojureWasm",
+              "description": "ClojureWasm ➕ 9⭐",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A dialect of Lisp that's embedded in Python",
-                "homepage": "http://hylang.org",
-                "id": 7184072,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-27T18:03:22Z",
-                "open_issues": 10,
-                "owner": "hylang",
-                "repo": "hy",
-                "stars": 5449,
+                "description": "A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.",
+                "homepage": null,
+                "id": 1147041773,
+                "language": "Zig",
+                "license": "EPL-2.0",
+                "last_commit": "2026-12-01T18:07:33Z",
+                "open_issues": 1,
+                "owner": "clojurewasm",
+                "repo": "ClojureWasm",
+                "stars": 200,
                 "topics": [
+                  "clojure",
                   "compiler",
-                  "hy",
-                  "lisps",
-                  "macros",
-                  "metaprogramming",
-                  "python"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Lux",
-              "description": "Lux ➕ 9⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The Lux Programming Language",
-                "homepage": null,
-                "id": 35055585,
-                "language": "Emacs Lisp",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-16T21:15:25Z",
-                "open_issues": 0,
-                "owner": "LuxLang",
-                "repo": "lux",
-                "stars": 1750,
-                "topics": [
-                  "clojure",
-                  "functional-languages",
-                  "functional-programming",
-                  "haskell",
-                  "javascript",
-                  "jvm-languages",
-                  "language",
-                  "lisp",
-                  "lua",
-                  "macros",
+                  "ffi",
+                  "interpreter",
+                  "nrepl",
                   "programming-language",
-                  "python",
-                  "ruby",
-                  "types"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ClojureDart",
-              "description": "ClojureDart ➕ 9⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Clojure dialect for Flutter and Dart",
-                "homepage": null,
-                "id": 332686695,
-                "language": "Clojure",
-                "license": null,
-                "last_commit": "2026-11-09T10:49:51Z",
-                "open_issues": 128,
-                "owner": "Tensegritics",
-                "repo": "ClojureDart",
-                "stars": 1656,
-                "topics": [
-                  "clojure",
-                  "dart",
-                  "flutter",
-                  "native",
-                  "ui"
+                  "wasi",
+                  "wasm",
+                  "webassembly",
+                  "zig"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -560,7 +556,7 @@
             {
               "node_type": "item",
               "title": "Phel",
-              "description": "Phel 🔗 ➕ 9⭐",
+              "description": "Phel 🔗 ➕ 8⭐",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -599,32 +595,67 @@
             },
             {
               "node_type": "item",
-              "title": "ClojureWasm",
-              "description": "ClojureWasm ➕ 9⭐",
+              "title": "Sheaf",
+              "description": "Sheaf 🔗 ➕ 8⭐",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.",
+                "description": "A functional language for machine learning. Inspired by Clojure, compiled to GPUs.",
+                "homepage": "https://www.sheaf-lang.org",
+                "id": 1131844305,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2026-11-29T14:30:13Z",
+                "open_issues": 7,
+                "owner": "sheaf-lang",
+                "repo": "sheaf",
+                "stars": 63,
+                "topics": [
+                  "compiler",
+                  "functional-programming",
+                  "iree",
+                  "lisp",
+                  "lisp-compiler",
+                  "machine-learning",
+                  "mlir",
+                  "rust",
+                  "stablehlo"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Lux",
+              "description": "Lux ➕ 7⭐",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The Lux Programming Language",
                 "homepage": null,
-                "id": 1147041773,
-                "language": "Zig",
-                "license": "EPL-2.0",
-                "last_commit": "2026-11-11T19:34:58Z",
-                "open_issues": 1,
-                "owner": "clojurewasm",
-                "repo": "ClojureWasm",
-                "stars": 198,
+                "id": 35055585,
+                "language": "Emacs Lisp",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-16T21:15:25Z",
+                "open_issues": 0,
+                "owner": "LuxLang",
+                "repo": "lux",
+                "stars": 1750,
                 "topics": [
                   "clojure",
-                  "compiler",
-                  "ffi",
-                  "interpreter",
-                  "nrepl",
+                  "functional-languages",
+                  "functional-programming",
+                  "haskell",
+                  "javascript",
+                  "jvm-languages",
+                  "language",
+                  "lisp",
+                  "lua",
+                  "macros",
                   "programming-language",
-                  "wasi",
-                  "wasm",
-                  "webassembly",
-                  "zig"
+                  "python",
+                  "ruby",
+                  "types"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -652,31 +683,32 @@
             },
             {
               "node_type": "item",
-              "title": "Sheaf",
-              "description": "Sheaf 🔗 ➕ 7⭐",
+              "title": "Ferret",
+              "description": "Ferret 🔗 ➕ 6⭐",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A functional language for machine learning. Inspired by Clojure, compiled to GPUs.",
-                "homepage": "https://www.sheaf-lang.org",
-                "id": 1131844305,
-                "language": "Rust",
-                "license": "MIT",
-                "last_commit": "2026-11-29T14:30:13Z",
-                "open_issues": 7,
-                "owner": "sheaf-lang",
-                "repo": "sheaf",
-                "stars": 62,
+                "description": "Ferret is a free software lisp implementation for real time embedded control systems.",
+                "homepage": "https://ferret-lang.org",
+                "id": 57292703,
+                "language": "Makefile",
+                "license": "BSD-2-Clause",
+                "last_commit": "2022-08-31T15:00:31Z",
+                "open_issues": 15,
+                "owner": "nakkaya",
+                "repo": "ferret",
+                "stars": 1133,
                 "topics": [
+                  "arduino",
+                  "arm",
+                  "atmega",
+                  "bare-metal",
+                  "clojure",
                   "compiler",
-                  "functional-programming",
-                  "iree",
+                  "embedded-systems",
                   "lisp",
-                  "lisp-compiler",
-                  "machine-learning",
-                  "mlir",
-                  "rust",
-                  "stablehlo"
+                  "microcontroller",
+                  "teensy"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -728,36 +760,6 @@
                   "elisp",
                   "emacs",
                   "lisp"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ClojureElisp",
-              "description": "ClojureElisp 🔗 ➕ 6⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A Clojure dialect that compiles to Emacs Lisp",
-                "homepage": "https://cljdoc.org/d/io.github.buddhilw/clojure-elisp",
-                "id": 1126077160,
-                "language": "Clojure",
-                "license": "MIT",
-                "last_commit": "2026-10-08T23:39:43Z",
-                "open_issues": 0,
-                "owner": "BuddhiLW",
-                "repo": "clojure-elisp",
-                "stars": 35,
-                "topics": [
-                  "cljel",
-                  "clojure",
-                  "compiler",
-                  "elisp",
-                  "emacs",
-                  "emacs-lisp",
-                  "lisp",
-                  "transpiler"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -852,11 +854,41 @@
                 "open_issues": 14,
                 "owner": "squint-cljs",
                 "repo": "cherry",
-                "stars": 667,
+                "stars": 668,
                 "topics": [
                   "cherry-cljs",
                   "clojure",
                   "clojurescript"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ClojureElisp",
+              "description": "ClojureElisp 🔗 ➕ 5⭐",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A Clojure dialect that compiles to Emacs Lisp",
+                "homepage": "https://cljdoc.org/d/io.github.buddhilw/clojure-elisp",
+                "id": 1126077160,
+                "language": "Clojure",
+                "license": "MIT",
+                "last_commit": "2026-10-08T23:39:43Z",
+                "open_issues": 0,
+                "owner": "BuddhiLW",
+                "repo": "clojure-elisp",
+                "stars": 35,
+                "topics": [
+                  "cljel",
+                  "clojure",
+                  "compiler",
+                  "elisp",
+                  "emacs",
+                  "emacs-lisp",
+                  "lisp",
+                  "transpiler"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -889,38 +921,6 @@
                   "programming-language",
                   "repl",
                   "transpiler"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Ferret",
-              "description": "Ferret 🔗 ➕ 4⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Ferret is a free software lisp implementation for real time embedded control systems.",
-                "homepage": "https://ferret-lang.org",
-                "id": 57292703,
-                "language": "Makefile",
-                "license": "BSD-2-Clause",
-                "last_commit": "2022-08-31T15:00:31Z",
-                "open_issues": 15,
-                "owner": "nakkaya",
-                "repo": "ferret",
-                "stars": 1132,
-                "topics": [
-                  "arduino",
-                  "arm",
-                  "atmega",
-                  "bare-metal",
-                  "clojure",
-                  "compiler",
-                  "embedded-systems",
-                  "lisp",
-                  "microcontroller",
-                  "teensy"
                 ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -1155,34 +1155,6 @@
             },
             {
               "node_type": "item",
-              "title": "Liz",
-              "description": "Liz ➕ 1⭐",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Lisp-flavored general-purpose programming language (based on Zig)",
-                "homepage": null,
-                "id": 316718841,
-                "language": "Clojure",
-                "license": "MIT",
-                "last_commit": "2021-10-02T12:30:44Z",
-                "open_issues": 0,
-                "owner": "dundalek",
-                "repo": "liz",
-                "stars": 293,
-                "topics": [
-                  "clojure",
-                  "compiler",
-                  "language",
-                  "lisp",
-                  "liz",
-                  "zig"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
               "title": "Glojure",
               "description": "Glojure ➕ 1⭐",
               "children": [],
@@ -1361,7 +1333,7 @@
                 "id": 204033737,
                 "language": "Go",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-03T09:48:09Z",
+                "last_commit": "2026-12-01T22:09:32Z",
                 "open_issues": 0,
                 "owner": "rcarmo",
                 "repo": "go-joker",
@@ -1483,11 +1455,11 @@
             "id": 1256501697,
             "language": "Scheme",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-01T07:58:57Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-02T15:26:34Z",
+            "open_issues": 27,
             "owner": "jolt-lang",
             "repo": "jolt",
-            "stars": 424,
+            "stars": 435,
             "topics": [
               "chez",
               "chez-scheme",
@@ -1504,7 +1476,7 @@
         {
           "node_type": "item",
           "title": "Glisp",
-          "description": "Glisp 🔗 ➕ 422 commits",
+          "description": "Glisp 🔗 ➕ 426 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1533,7 +1505,7 @@
         {
           "node_type": "item",
           "title": "ClojureWasm",
-          "description": "ClojureWasm ➕ 414 commits",
+          "description": "ClojureWasm ➕ 402 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1542,11 +1514,11 @@
             "id": 1147041773,
             "language": "Zig",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-11T19:34:58Z",
+            "last_commit": "2026-12-01T18:07:33Z",
             "open_issues": 1,
             "owner": "clojurewasm",
             "repo": "ClojureWasm",
-            "stars": 198,
+            "stars": 200,
             "topics": [
               "clojure",
               "compiler",
@@ -1565,7 +1537,7 @@
         {
           "node_type": "item",
           "title": "Clojurific",
-          "description": "Clojurific ➕ 341 commits",
+          "description": "Clojurific ➕ 345 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1574,7 +1546,7 @@
             "id": 1404071107,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T04:48:32Z",
+            "last_commit": "2026-12-02T13:41:55Z",
             "open_issues": 1,
             "owner": "WhimsicalCode",
             "repo": "clojurific",
@@ -1586,7 +1558,7 @@
         {
           "node_type": "item",
           "title": "Phel",
-          "description": "Phel 🔗 ➕ 320 commits",
+          "description": "Phel 🔗 ➕ 309 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1626,7 +1598,7 @@
         {
           "node_type": "item",
           "title": "clojurust",
-          "description": "clojurust 🔗 ➕ 277 commits",
+          "description": "clojurust 🔗 ➕ 282 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1635,11 +1607,11 @@
             "id": 1171100503,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T05:25:35Z",
-            "open_issues": 44,
+            "last_commit": "2026-12-02T04:51:02Z",
+            "open_issues": 45,
             "owner": "csm",
             "repo": "clojurust",
-            "stars": 134,
+            "stars": 135,
             "topics": [
               "clojure",
               "rust"
@@ -1650,7 +1622,7 @@
         {
           "node_type": "item",
           "title": "babashka",
-          "description": "babashka 🔗 ➕ 148 commits",
+          "description": "babashka 🔗 ➕ 151 commits",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1659,7 +1631,7 @@
             "id": 201467090,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T11:38:26Z",
+            "last_commit": "2026-12-02T11:46:19Z",
             "open_issues": 31,
             "owner": "babashka",
             "repo": "babashka",
@@ -1687,11 +1659,11 @@
             "id": 21428070,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T18:19:05Z",
-            "open_issues": 92,
+            "last_commit": "2026-12-01T19:32:00Z",
+            "open_issues": 93,
             "owner": "jank-lang",
             "repo": "jank",
-            "stars": 3416,
+            "stars": 3417,
             "topics": [
               "clojure",
               "compiler",
@@ -1703,34 +1675,6 @@
               "llvm",
               "native",
               "programming-language"
-            ]
-          },
-          "first_seen": "2026-08-29T02:19:28.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "let-go",
-          "description": "let-go 🔗 ➕ 110 commits",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Almost Clojure written in Go.",
-            "homepage": "https://nooga.github.io/let-go",
-            "id": 340518175,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2026-11-30T19:24:31Z",
-            "open_issues": 185,
-            "owner": "nooga",
-            "repo": "let-go",
-            "stars": 585,
-            "topics": [
-              "clojure",
-              "compiler",
-              "go",
-              "interpreter",
-              "scripting-language",
-              "vm"
             ]
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
@@ -1757,11 +1701,39 @@
           "first_seen": "2026-08-29T02:19:28.125Z"
         },
         {
+          "node_type": "item",
+          "title": "let-go",
+          "description": "let-go 🔗 ➕ 101 commits",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Almost Clojure written in Go.",
+            "homepage": "https://nooga.github.io/let-go",
+            "id": 340518175,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-12-02T15:12:02Z",
+            "open_issues": 185,
+            "owner": "nooga",
+            "repo": "let-go",
+            "stars": 586,
+            "topics": [
+              "clojure",
+              "compiler",
+              "go",
+              "interpreter",
+              "scripting-language",
+              "vm"
+            ]
+          },
+          "first_seen": "2026-08-29T02:19:28.125Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
               "title": "Clojol",
-              "description": "Clojol ➕ 81 commits",
+              "description": "Clojol ➕ 84 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1770,11 +1742,11 @@
                 "id": 1457487906,
                 "language": "Java",
                 "license": "Unlicense",
-                "last_commit": "2026-11-30T13:28:09Z",
+                "last_commit": "2026-12-02T14:34:03Z",
                 "open_issues": 0,
                 "owner": "kimtg",
                 "repo": "Clojol",
-                "stars": 14,
+                "stars": 17,
                 "topics": []
               },
               "first_seen": "2026-11-27T02:17:48.745Z"
@@ -1782,7 +1754,7 @@
             {
               "node_type": "item",
               "title": "Janet",
-              "description": "Janet 🔗 ➕ 69 commits",
+              "description": "Janet 🔗 ➕ 73 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1791,11 +1763,11 @@
                 "id": 84521458,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:11:44Z",
-                "open_issues": 72,
+                "last_commit": "2026-12-01T13:34:32Z",
+                "open_issues": 71,
                 "owner": "janet-lang",
                 "repo": "janet",
-                "stars": 4496,
+                "stars": 4499,
                 "topics": [
                   "c",
                   "functional-language",
@@ -1813,7 +1785,7 @@
             {
               "node_type": "item",
               "title": "Squint",
-              "description": "Squint 🔗 ➕ 69 commits",
+              "description": "Squint 🔗 ➕ 70 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1826,7 +1798,7 @@
                 "open_issues": 18,
                 "owner": "squint-cljs",
                 "repo": "squint",
-                "stars": 938,
+                "stars": 939,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -1851,7 +1823,7 @@
                 "open_issues": 0,
                 "owner": "clojure",
                 "repo": "clojure",
-                "stars": 10993,
+                "stars": 10994,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
@@ -1888,7 +1860,7 @@
             {
               "node_type": "item",
               "title": "Sheaf",
-              "description": "Sheaf 🔗 ➕ 48 commits",
+              "description": "Sheaf 🔗 ➕ 46 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1901,7 +1873,7 @@
                 "open_issues": 7,
                 "owner": "sheaf-lang",
                 "repo": "sheaf",
-                "stars": 62,
+                "stars": 63,
                 "topics": [
                   "compiler",
                   "functional-programming",
@@ -1919,7 +1891,7 @@
             {
               "node_type": "item",
               "title": "Venice",
-              "description": "Venice ➕ 25 commits",
+              "description": "Venice ➕ 26 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1951,8 +1923,29 @@
             },
             {
               "node_type": "item",
+              "title": "Gloat",
+              "description": "Gloat ➕ 23 commits",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Glojure AOT Tool",
+                "homepage": null,
+                "id": 1147596150,
+                "language": "Clojure",
+                "license": "MIT",
+                "last_commit": "2026-11-27T21:31:04Z",
+                "open_issues": 3,
+                "owner": "gloathub",
+                "repo": "gloat",
+                "stars": 56,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
               "title": "go-joker",
-              "description": "go-joker 🔗 ➕ 25 commits",
+              "description": "go-joker 🔗 ➕ 23 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1961,7 +1954,7 @@
                 "id": 204033737,
                 "language": "Go",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-03T09:48:09Z",
+                "last_commit": "2026-12-01T22:09:32Z",
                 "open_issues": 0,
                 "owner": "rcarmo",
                 "repo": "go-joker",
@@ -1973,7 +1966,7 @@
             {
               "node_type": "item",
               "title": "Lux",
-              "description": "Lux ➕ 23 commits",
+              "description": "Lux ➕ 21 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2008,29 +2001,8 @@
             },
             {
               "node_type": "item",
-              "title": "Gloat",
-              "description": "Gloat ➕ 23 commits",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Glojure AOT Tool",
-                "homepage": null,
-                "id": 1147596150,
-                "language": "Clojure",
-                "license": "MIT",
-                "last_commit": "2026-11-27T21:31:04Z",
-                "open_issues": 3,
-                "owner": "gloathub",
-                "repo": "gloat",
-                "stars": 56,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
               "title": "Joker",
-              "description": "Joker 🔗 ➕ 19 commits",
+              "description": "Joker 🔗 ➕ 18 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2069,67 +2041,8 @@
                 "open_issues": 2,
                 "owner": "glojurelang",
                 "repo": "glojure",
-                "stars": 740,
+                "stars": 741,
                 "topics": []
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Carp",
-              "description": "Carp ➕ 15 commits",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A statically typed lisp, without a GC, for real-time applications.",
-                "homepage": null,
-                "id": 49426320,
-                "language": "Haskell",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-04T12:50:50Z",
-                "open_issues": 148,
-                "owner": "carp-lang",
-                "repo": "Carp",
-                "stars": 6117,
-                "topics": [
-                  "functional",
-                  "functional-programming",
-                  "game-development",
-                  "gamedev",
-                  "games",
-                  "language",
-                  "lisp",
-                  "repl",
-                  "static",
-                  "typed"
-                ]
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ClojureDart",
-              "description": "ClojureDart ➕ 15 commits",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Clojure dialect for Flutter and Dart",
-                "homepage": null,
-                "id": 332686695,
-                "language": "Clojure",
-                "license": null,
-                "last_commit": "2026-11-09T10:49:51Z",
-                "open_issues": 128,
-                "owner": "Tensegritics",
-                "repo": "ClojureDart",
-                "stars": 1656,
-                "topics": [
-                  "clojure",
-                  "dart",
-                  "flutter",
-                  "native",
-                  "ui"
-                ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
             },
@@ -2151,6 +2064,33 @@
                 "repo": "cloture",
                 "stars": 403,
                 "topics": []
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ClojureDart",
+              "description": "ClojureDart ➕ 13 commits",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Clojure dialect for Flutter and Dart",
+                "homepage": null,
+                "id": 332686695,
+                "language": "Clojure",
+                "license": null,
+                "last_commit": "2026-11-09T10:49:51Z",
+                "open_issues": 128,
+                "owner": "Tensegritics",
+                "repo": "ClojureDart",
+                "stars": 1657,
+                "topics": [
+                  "clojure",
+                  "dart",
+                  "flutter",
+                  "native",
+                  "ui"
+                ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
             },
@@ -2185,22 +2125,33 @@
             },
             {
               "node_type": "item",
-              "title": "ClojureScript",
-              "description": "ClojureScript ➕ 10 commits",
+              "title": "Carp",
+              "description": "Carp ➕ 10 commits",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Clojure to JS compiler",
+                "description": "A statically typed lisp, without a GC, for real-time applications.",
                 "homepage": null,
-                "id": 2080922,
-                "language": "Clojure",
-                "license": "EPL-1.0",
-                "last_commit": "2026-11-30T21:38:17Z",
-                "open_issues": 8,
-                "owner": "clojure",
-                "repo": "clojurescript",
-                "stars": 9392,
-                "topics": []
+                "id": 49426320,
+                "language": "Haskell",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-04T12:50:50Z",
+                "open_issues": 148,
+                "owner": "carp-lang",
+                "repo": "Carp",
+                "stars": 6120,
+                "topics": [
+                  "functional",
+                  "functional-programming",
+                  "game-development",
+                  "gamedev",
+                  "games",
+                  "language",
+                  "lisp",
+                  "repl",
+                  "static",
+                  "typed"
+                ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
             },
@@ -2263,6 +2214,27 @@
             },
             {
               "node_type": "item",
+              "title": "ClojureScript",
+              "description": "ClojureScript ➕ 9 commits",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Clojure to JS compiler",
+                "homepage": null,
+                "id": 2080922,
+                "language": "Clojure",
+                "license": "EPL-1.0",
+                "last_commit": "2026-11-30T21:38:17Z",
+                "open_issues": 8,
+                "owner": "clojure",
+                "repo": "clojurescript",
+                "stars": 9392,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
               "title": "vxlisp",
               "description": "vxlisp ➕ 9 commits",
               "children": [],
@@ -2284,6 +2256,31 @@
             },
             {
               "node_type": "item",
+              "title": "Cherry",
+              "description": "Cherry 🔗 ➕ 8 commits",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Experimental ClojureScript to ES6 module compiler",
+                "homepage": "https://squint-cljs.github.io/cherry",
+                "id": 515929877,
+                "language": "Clojure",
+                "license": null,
+                "last_commit": "2026-11-30T12:48:59Z",
+                "open_issues": 14,
+                "owner": "squint-cljs",
+                "repo": "cherry",
+                "stars": 668,
+                "topics": [
+                  "cherry-cljs",
+                  "clojure",
+                  "clojurescript"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
               "title": "Cream",
               "description": "Cream ➕ 8 commits",
               "children": [],
@@ -2300,36 +2297,6 @@
                 "repo": "cream",
                 "stars": 177,
                 "topics": []
-              },
-              "first_seen": "2026-08-29T02:19:28.125Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ClojureElisp",
-              "description": "ClojureElisp 🔗 ➕ 8 commits",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A Clojure dialect that compiles to Emacs Lisp",
-                "homepage": "https://cljdoc.org/d/io.github.buddhilw/clojure-elisp",
-                "id": 1126077160,
-                "language": "Clojure",
-                "license": "MIT",
-                "last_commit": "2026-10-08T23:39:43Z",
-                "open_issues": 0,
-                "owner": "BuddhiLW",
-                "repo": "clojure-elisp",
-                "stars": 35,
-                "topics": [
-                  "cljel",
-                  "clojure",
-                  "compiler",
-                  "elisp",
-                  "emacs",
-                  "emacs-lisp",
-                  "lisp",
-                  "transpiler"
-                ]
               },
               "first_seen": "2026-08-29T02:19:28.125Z"
             },
@@ -2429,6 +2396,36 @@
             },
             {
               "node_type": "item",
+              "title": "ClojureElisp",
+              "description": "ClojureElisp 🔗 ➕ 4 commits",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A Clojure dialect that compiles to Emacs Lisp",
+                "homepage": "https://cljdoc.org/d/io.github.buddhilw/clojure-elisp",
+                "id": 1126077160,
+                "language": "Clojure",
+                "license": "MIT",
+                "last_commit": "2026-10-08T23:39:43Z",
+                "open_issues": 0,
+                "owner": "BuddhiLW",
+                "repo": "clojure-elisp",
+                "stars": 35,
+                "topics": [
+                  "cljel",
+                  "clojure",
+                  "compiler",
+                  "elisp",
+                  "emacs",
+                  "emacs-lisp",
+                  "lisp",
+                  "transpiler"
+                ]
+              },
+              "first_seen": "2026-08-29T02:19:28.125Z"
+            },
+            {
+              "node_type": "item",
               "title": "Cljbang",
               "description": "Cljbang ➕ 2 commits",
               "children": [],
@@ -2486,7 +2483,7 @@
                 "id": 440647335,
                 "language": "Clojure",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-17T09:26:45Z",
+                "last_commit": "2026-12-01T17:18:10Z",
                 "open_issues": 6,
                 "owner": "erdos",
                 "repo": "uclj",
@@ -2584,11 +2581,11 @@
             "id": 1457487906,
             "language": "Java",
             "license": "Unlicense",
-            "last_commit": "2026-11-30T13:28:09Z",
+            "last_commit": "2026-12-02T14:34:03Z",
             "open_issues": 0,
             "owner": "kimtg",
             "repo": "Clojol",
-            "stars": 14,
+            "stars": 17,
             "topics": []
           },
           "first_seen": "2026-11-27T02:17:48.745Z"
@@ -2605,7 +2602,7 @@
             "id": 1404071107,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T04:48:32Z",
+            "last_commit": "2026-12-02T13:41:55Z",
             "open_issues": 1,
             "owner": "WhimsicalCode",
             "repo": "clojurific",
@@ -2735,11 +2732,11 @@
             "id": 1256501697,
             "language": "Scheme",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-01T07:58:57Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-02T15:26:34Z",
+            "open_issues": 27,
             "owner": "jolt-lang",
             "repo": "jolt",
-            "stars": 424,
+            "stars": 435,
             "topics": [
               "chez",
               "chez-scheme",
@@ -2911,11 +2908,11 @@
                 "id": 1171100503,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T05:25:35Z",
-                "open_issues": 44,
+                "last_commit": "2026-12-02T04:51:02Z",
+                "open_issues": 45,
                 "owner": "csm",
                 "repo": "clojurust",
-                "stars": 134,
+                "stars": 135,
                 "topics": [
                   "clojure",
                   "rust"
@@ -3060,11 +3057,11 @@
                 "id": 1147041773,
                 "language": "Zig",
                 "license": "EPL-2.0",
-                "last_commit": "2026-11-11T19:34:58Z",
+                "last_commit": "2026-12-01T18:07:33Z",
                 "open_issues": 1,
                 "owner": "clojurewasm",
                 "repo": "ClojureWasm",
-                "stars": 198,
+                "stars": 200,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -3149,7 +3146,7 @@
                 "open_issues": 7,
                 "owner": "sheaf-lang",
                 "repo": "sheaf",
-                "stars": 62,
+                "stars": 63,
                 "topics": [
                   "compiler",
                   "functional-programming",
@@ -3221,7 +3218,7 @@
             "open_issues": 0,
             "owner": "clojure",
             "repo": "clojure",
-            "stars": 10993,
+            "stars": 10994,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
@@ -3242,7 +3239,7 @@
             "open_issues": 61,
             "owner": "kanaka",
             "repo": "mal",
-            "stars": 10777,
+            "stars": 10780,
             "topics": [
               "bash",
               "c",
@@ -3305,7 +3302,7 @@
             "open_issues": 148,
             "owner": "carp-lang",
             "repo": "Carp",
-            "stars": 6117,
+            "stars": 6120,
             "topics": [
               "functional",
               "functional-programming",
@@ -3361,7 +3358,7 @@
             "id": 201467090,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T11:38:26Z",
+            "last_commit": "2026-12-02T11:46:19Z",
             "open_issues": 31,
             "owner": "babashka",
             "repo": "babashka",
@@ -3389,11 +3386,11 @@
             "id": 84521458,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:11:44Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-01T13:34:32Z",
+            "open_issues": 71,
             "owner": "janet-lang",
             "repo": "janet",
-            "stars": 4496,
+            "stars": 4499,
             "topics": [
               "c",
               "functional-language",
@@ -3420,11 +3417,11 @@
             "id": 21428070,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T18:19:05Z",
-            "open_issues": 92,
+            "last_commit": "2026-12-01T19:32:00Z",
+            "open_issues": 93,
             "owner": "jank-lang",
             "repo": "jank",
-            "stars": 3416,
+            "stars": 3417,
             "topics": [
               "clojure",
               "compiler",
@@ -3688,7 +3685,7 @@
             "open_issues": 128,
             "owner": "Tensegritics",
             "repo": "ClojureDart",
-            "stars": 1656,
+            "stars": 1657,
             "topics": [
               "clojure",
               "dart",
@@ -3773,7 +3770,7 @@
             "open_issues": 15,
             "owner": "nakkaya",
             "repo": "ferret",
-            "stars": 1132,
+            "stars": 1133,
             "topics": [
               "arduino",
               "arm",
@@ -3897,7 +3894,7 @@
             "open_issues": 18,
             "owner": "squint-cljs",
             "repo": "squint",
-            "stars": 938,
+            "stars": 939,
             "topics": [
               "clojure",
               "clojurescript",
@@ -3943,7 +3940,7 @@
             "open_issues": 2,
             "owner": "glojurelang",
             "repo": "glojure",
-            "stars": 740,
+            "stars": 741,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
@@ -3985,7 +3982,7 @@
             "open_issues": 14,
             "owner": "squint-cljs",
             "repo": "cherry",
-            "stars": 667,
+            "stars": 668,
             "topics": [
               "cherry-cljs",
               "clojure",
@@ -4032,11 +4029,11 @@
             "id": 340518175,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:24:31Z",
+            "last_commit": "2026-12-02T15:12:02Z",
             "open_issues": 185,
             "owner": "nooga",
             "repo": "let-go",
-            "stars": 585,
+            "stars": 586,
             "topics": [
               "clojure",
               "compiler",
@@ -4221,7 +4218,7 @@
         {
           "node_type": "item",
           "title": "Jolt",
-          "description": "Jolt 🔗 A Clojure compiler implemented on top of Chez Scheme Scheme 422⭐",
+          "description": "Jolt 🔗 A Clojure compiler implemented on top of Chez Scheme Scheme 425⭐",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4230,11 +4227,11 @@
             "id": 1256501697,
             "language": "Scheme",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-01T07:58:57Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-02T15:26:34Z",
+            "open_issues": 27,
             "owner": "jolt-lang",
             "repo": "jolt",
-            "stars": 424,
+            "stars": 435,
             "topics": [
               "chez",
               "chez-scheme",
@@ -4461,11 +4458,11 @@
             "id": 1147041773,
             "language": "Zig",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-11T19:34:58Z",
+            "last_commit": "2026-12-01T18:07:33Z",
             "open_issues": 1,
             "owner": "clojurewasm",
             "repo": "ClojureWasm",
-            "stars": 198,
+            "stars": 200,
             "topics": [
               "clojure",
               "compiler",
@@ -4582,7 +4579,7 @@
             "id": 440647335,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-17T09:26:45Z",
+            "last_commit": "2026-12-01T17:18:10Z",
             "open_issues": 6,
             "owner": "erdos",
             "repo": "uclj",
@@ -4643,6 +4640,30 @@
         },
         {
           "node_type": "item",
+          "title": "clojurust",
+          "description": "clojurust 🔗 A Clojure dialect Rust 134⭐",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Clojure dialect",
+            "homepage": "https://clj.rs",
+            "id": 1171100503,
+            "language": "Rust",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-02T04:51:02Z",
+            "open_issues": 45,
+            "owner": "csm",
+            "repo": "clojurust",
+            "stars": 135,
+            "topics": [
+              "clojure",
+              "rust"
+            ]
+          },
+          "first_seen": "2026-08-29T02:19:28.125Z"
+        },
+        {
+          "node_type": "item",
           "title": "Cormorant",
           "description": "Cormorant Clojure(ish) interpreter in Swift Swift 133⭐",
           "children": [],
@@ -4659,30 +4680,6 @@
             "repo": "Cormorant",
             "stars": 133,
             "topics": []
-          },
-          "first_seen": "2026-08-29T02:19:28.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "clojurust",
-          "description": "clojurust 🔗 A Clojure dialect Rust 133⭐",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Clojure dialect",
-            "homepage": "https://clj.rs",
-            "id": 1171100503,
-            "language": "Rust",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-01T05:25:35Z",
-            "open_issues": 44,
-            "owner": "csm",
-            "repo": "clojurust",
-            "stars": 134,
-            "topics": [
-              "clojure",
-              "rust"
-            ]
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
         },
@@ -4875,6 +4872,37 @@
         },
         {
           "node_type": "item",
+          "title": "Sheaf",
+          "description": "Sheaf 🔗 A functional language for machine learning. Inspired by Clojure, compiled to GPUs. Rust 63⭐",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A functional language for machine learning. Inspired by Clojure, compiled to GPUs.",
+            "homepage": "https://www.sheaf-lang.org",
+            "id": 1131844305,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2026-11-29T14:30:13Z",
+            "open_issues": 7,
+            "owner": "sheaf-lang",
+            "repo": "sheaf",
+            "stars": 63,
+            "topics": [
+              "compiler",
+              "functional-programming",
+              "iree",
+              "lisp",
+              "lisp-compiler",
+              "machine-learning",
+              "mlir",
+              "rust",
+              "stablehlo"
+            ]
+          },
+          "first_seen": "2026-08-29T02:19:28.125Z"
+        },
+        {
+          "node_type": "item",
           "title": "Bridje",
           "description": "Bridje Bridje is a statically typed LISP targeting GraalVM, drawing inspiration from Clojure, Haskell and Kotlin. Kotlin 62⭐",
           "children": [],
@@ -4891,37 +4919,6 @@
             "repo": "bridje",
             "stars": 62,
             "topics": []
-          },
-          "first_seen": "2026-08-29T02:19:28.125Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Sheaf",
-          "description": "Sheaf 🔗 A functional language for machine learning. Inspired by Clojure, compiled to GPUs. Rust 62⭐",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A functional language for machine learning. Inspired by Clojure, compiled to GPUs.",
-            "homepage": "https://www.sheaf-lang.org",
-            "id": 1131844305,
-            "language": "Rust",
-            "license": "MIT",
-            "last_commit": "2026-11-29T14:30:13Z",
-            "open_issues": 7,
-            "owner": "sheaf-lang",
-            "repo": "sheaf",
-            "stars": 62,
-            "topics": [
-              "compiler",
-              "functional-programming",
-              "iree",
-              "lisp",
-              "lisp-compiler",
-              "machine-learning",
-              "mlir",
-              "rust",
-              "stablehlo"
-            ]
           },
           "first_seen": "2026-08-29T02:19:28.125Z"
         },
@@ -5044,7 +5041,7 @@
             "open_issues": 0,
             "owner": "rhysd",
             "repo": "Crisp",
-            "stars": 47,
+            "stars": 46,
             "topics": [
               "crystal",
               "language",
@@ -5065,7 +5062,7 @@
             "id": 1404071107,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T04:48:32Z",
+            "last_commit": "2026-12-02T13:41:55Z",
             "open_issues": 1,
             "owner": "WhimsicalCode",
             "repo": "clojurific",
@@ -5123,7 +5120,7 @@
         {
           "node_type": "item",
           "title": "ClojureElisp",
-          "description": "ClojureElisp 🔗 A Clojure dialect that compiles to Emacs Lisp Clojure 36⭐",
+          "description": "ClojureElisp 🔗 A Clojure dialect that compiles to Emacs Lisp Clojure 35⭐",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -5282,7 +5279,7 @@
             "id": 204033737,
             "language": "Go",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-03T09:48:09Z",
+            "last_commit": "2026-12-01T22:09:32Z",
             "open_issues": 0,
             "owner": "rcarmo",
             "repo": "go-joker",
@@ -5537,11 +5534,11 @@
             "id": 1457487906,
             "language": "Java",
             "license": "Unlicense",
-            "last_commit": "2026-11-30T13:28:09Z",
+            "last_commit": "2026-12-02T14:34:03Z",
             "open_issues": 0,
             "owner": "kimtg",
             "repo": "Clojol",
-            "stars": 14,
+            "stars": 17,
             "topics": []
           },
           "first_seen": "2026-11-27T02:17:48.745Z"
@@ -6071,7 +6068,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:59:48.234Z",
+    "last_updated": "2026-12-02T15:41:11.647Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Clojure-like projects including programming languages, ports, dialects, compilers, interpreters etc",
@@ -6079,7 +6076,7 @@
       "id": 1030442505,
       "language": "Clojure",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-30T06:46:38Z",
+      "last_commit": "2026-12-01T14:50:57Z",
       "open_issues": 0,
       "owner": "ilevd",
       "repo": "clojure-like",
@@ -6098,7 +6095,7 @@
         "programming-languages"
       ]
     },
-    "original_repository_sha": "4d6cab19365e6c2cfcfd7259c06e2dbde6a7d713",
+    "original_repository_sha": "e34c21ba522d7ad95238acf03b74df6e18e4e263",
     "enhanced_repository": "enhansome/enhansome-clojure-like",
     "enhanced_repository_description": null,
     "title": "Awesome Clojure-like with stars"
